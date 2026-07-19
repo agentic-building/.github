@@ -5,7 +5,7 @@ want in plain English, an AI agent writes the code, and they ship a live web pro
 they can use and share the same day.
 
 - **Workshop site:** https://agentic-building.github.io/
-- **Student starter:** [workshop-starter](https://github.com/agentic-building/workshop-starter) (click **Use this template** to build your own)
+- **Student starter:** [26summer-workshop-starter](https://github.com/agentic-building/26summer-workshop-starter) (click **Use this template** to build your own)
 
 You stay in charge of the idea. The agent handles the code. You read the changes,
 catch the bugs, and publish it live.
