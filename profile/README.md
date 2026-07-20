@@ -1,6 +1,6 @@
 # Agentic Building
 
-**Build something real.** In a single 90-minute session, students describe what they
+**Agentic coding for building product.** In a single 90-minute session, students describe what they
 want in plain English, an AI agent writes the code, and they ship a live web product
 they can use and share the same day.
 
